@@ -1,25 +1,25 @@
-# Hi there, I'm [Nama Lengkap Anda]! 👋
-### Computer Science Graduate | Node.js & Web Developer
+# Halo semua, saya Abdul Aziz! 👋
+### Backend Development | App & Web Developer
 
-A passionate Computer Science graduate focused on building scalable backend services and interactive web applications. Experienced in developing internal systems and managing local network infrastructures.
+Seorang lulusan Sarjana Komputer yang berfokus pada pengembangan *backend* yang *scalable* dan aplikasi yang interaktif. Memiliki pengalaman praktis dalam memelihara sistem internal instansi serta mengelola infrastruktur jaringan lokal.
 
-- 💼 Available for: **Frontend / Backend / Full-Stack Developer Roles**
-- 🌱 I’m currently sharpening my skills in: **Advanced Node.js & Microservices**
-- 💬 Ask me about: **JavaScript, RESTful APIs, and Web Security**
-- ✉️ How to reach me: **[Email Anda]**
+- 💼 Tersedia untuk posisi: **Frontend / Backend / Full-Stack Developer**
+- 🌱 Saat ini sedang mendalami: **Advanced Node.js, API & Microservices**
+- 💬 Tanya saya tentang: **JavaScript, RESTful API, dan Keamanan Web**
+- ✉️ Kontak saya melalui: **a.azist1011@gmail.com**
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🛠️ Teknologi & Alat Pengembangan
 
-- **Languages:** JavaScript (ES6+), HTML5, CSS3, Python (Basic)
-- **Backend & APIs:** Node.js, Express.js, RESTful API, Postman
-- **Databases:** MySQL / PostgreSQL
+- **Bahasa Pemrograman:** JavaScript (ES6+), HTML5, CSS3, Python
+- **Backend & API:** Node.js, Express.js, RESTful API, Postman
+- **Basis Data:** MySQL / PostgreSQL
 - **Version Control & Tools:** Git, GitHub, VS Code
-- **Networking & Hardware:** IP Camera Configuration, Routing & Subnetting
+- **Jaringan & Perangkat Keras:** Konfigurasi Kamera IP, Routing & Subnetting, NVR
 
 ---
 
-### 📊 My Featured Projects
-* 🌐 **[Nama Projek Web Node.js Anda]** - Full-stack web application with secure RESTful API integration.
-* 🛡️ **4-Channel IP CCTV Installation** - Network topology design, IP configuration, and NVR setup.
+### 📊 Projek Unggulan
+* 🌐 **E-Commerce** - Aplikasi web *full-stack* dengan integrasi RESTful API yang aman.
+* 🛡️ **Instalasi CCTV IP 4 Titik** - Perancangan topologi jaringan lokal, konfigurasi alamat IP, dan pengaturan NVR.
